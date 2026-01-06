@@ -1028,8 +1028,7 @@ describe("summarizationMiddleware", () => {
         name: "get_weather",
       }),
       new AIMessage({
-        content:
-          "It is 72F and sunny in NYC! " + "x".repeat(200), // Add enough chars to trigger summarization
+        content: `It is 72F and sunny in NYC! ${"x".repeat(200)}`, // Add enough chars to trigger summarization
       }),
       new HumanMessage("Thanks!"),
     ];
